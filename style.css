@@ -1,0 +1,94 @@
+/* style.css */
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+  html { scroll-behavior: smooth; }
+  body { background: #111; color: white; }
+
+header { position: sticky; top: 0; z-index: 10; background: #111; border-bottom: 1px solid #333; }
+.navbar { max-width: 1200px; margin: auto; padding: 20px 30px; display: flex; justify-content: space-between; align-items: center; }
+.logo { color: #ff5a1f; font-weight: bold; font-size: 22px; letter-spacing: 2px; }
+.nav-links { display: flex; gap: 25px; list-style: none; }
+.nav-links a, .socials a { color: white; text-decoration: none; font-weight: bold; }
+.nav-links a:hover, .socials a:hover { color: #ff5a1f; }
+
+.hero { min-height: 650px; display: flex; align-items: center; padding: 10%; background: linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.3)), url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=80") center/cover; }
+.hero-content p, .section-heading p, .orange-text { color: #ff5a1f; font-weight: bold; letter-spacing: 2px; margin-bottom: 15px; }
+.hero h1 { font-size: 70px; line-height: 1; margin-bottom: 30px; }
+.btn { display: inline-block; padding: 15px 28px; margin-right: 12px; text-decoration: none; font-weight: bold; }
+.primary-btn, .plan-card button, #calculateBtn { background: #ff5a1f; color: white; border: 0; cursor: pointer; }
+.secondary-btn { border: 2px solid white; color: white; }
+
+.statistics { display: flex; justify-content: space-around; text-align: center; padding: 45px 10%; background: #ff5a1f; }
+.statistics h2 { font-size: 38px; }
+.statistics p { margin-top: 8px; }
+
+.programs, .plans, .trainers, .testimonials, .contact { padding: 90px 10%; }
+.section-heading { text-align: center; margin-bottom: 45px; }
+.section-heading h2, .bmi-box h2 { font-size: 40px; }
+
+.program-grid, .trainer-grid, .plan-grid, .testimonial-grid { display: flex; justify-content: center; gap: 25px; }
+.program-card { width: 260px; height: 300px; padding: 190px 25px 20px; background-size: cover; background-position: center; position: relative; }
+.program-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent, rgba(0,0,0,.95)); }
+.program-card h3, .program-card p { position: relative; z-index: 1; }
+.program-card h3 { font-size: 23px; margin-bottom: 10px; }
+.strength { background-image: url("https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=600&q=80"); }
+.crossfit { background-image: url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=80"); }
+.weightloss { background-image: url("https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=600&q=80"); }
+.yoga { background-image: url("https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=600&q=80"); }
+
+.plans { background: #1b1b1b; }
+.toggle-box { display: flex; justify-content: center; align-items: center; gap: 12px; margin-bottom: 40px; }
+.active-label { color: #ff5a1f; font-weight: bold; }
+.toggle-box small { color: #ff5a1f; }
+.switch { width: 52px; height: 26px; position: relative; }
+.switch input { display: none; }
+.slider { position: absolute; inset: 0; background: #555; border-radius: 20px; cursor: pointer; }
+.slider::before { content: ""; width: 20px; height: 20px; position: absolute; left: 3px; top: 3px; background: white; border-radius: 50%; transition: .3s; }
+input:checked + .slider { background: #ff5a1f; }
+input:checked + .slider::before { transform: translateX(26px); }
+
+.plan-card { width: 310px; padding: 35px; background: #272727; text-align: center; border: 1px solid #444; }
+.plan-card.featured { border: 2px solid #ff5a1f; transform: scale(1.05); }
+.popular { color: #ff5a1f; font-weight: bold; margin-bottom: 12px; }
+.plan-card h3 { font-size: 28px; }
+.price { margin: 25px 0; }
+.currency { color: #ff5a1f; font-size: 25px; }
+.price-value { font-size: 48px; font-weight: bold; }
+.plan-card ul { list-style: none; text-align: left; line-height: 2.3; margin-bottom: 25px; }
+.plan-card button, #calculateBtn { padding: 14px 25px; font-weight: bold; width: 100%; }
+
+.trainer-card { width: 300px; background: #222; text-align: center; padding-bottom: 20px; }
+.trainer-card img { width: 100%; height: 320px; object-fit: cover; }
+.trainer-card h3 { margin: 18px 0 8px; }
+.trainer-card p { color: #ff5a1f; }
+
+.bmi-section { padding: 90px 10%; background: #ff5a1f; }
+.bmi-box { max-width: 1000px; margin: auto; display: flex; gap: 70px; align-items: center; }
+.bmi-box > div { width: 50%; }
+.bmi-form input { width: 100%; padding: 15px; border: none; margin-bottom: 15px; }
+#calculateBtn { background: #111; }
+#bmiResult { margin-top: 20px; padding: 15px; background: rgba(0,0,0,.2); font-weight: bold; }
+
+.testimonials { background: #1b1b1b; }
+.testimonial-card { background: #292929; padding: 30px; width: 400px; }
+.stars { color: #ff5a1f; margin-bottom: 15px; font-size: 22px; }
+.testimonial-card p { line-height: 1.7; margin-bottom: 20px; }
+
+.contact-grid { display: flex; gap: 35px; }
+.contact-grid iframe, .contact-info { width: 50%; min-height: 350px; border: 0; }
+.contact-info { background: #222; padding: 35px; }
+.contact-info h3 { color: #ff5a1f; margin-bottom: 25px; }
+.contact-info p { line-height: 1.9; }
+
+footer { background: #080808; padding: 40px 20px; text-align: center; }
+.socials { margin: 20px 0; display: flex; justify-content: center; gap: 25px; }
+footer p { color: #aaa; }
+
+@media (max-width: 800px) {
+.navbar, .nav-links, .statistics, .program-grid, .trainer-grid, .plan-grid, .testimonial-grid, .bmi-box, .contact-grid { flex-direction: column; }
+.navbar { gap: 15px; }
+.hero h1 { font-size: 48px; }
+.statistics { gap: 25px; }
+.program-card, .trainer-card, .plan-card, .testimonial-card, .bmi-box > div, .contact-grid iframe, .contact-info { width: 100%; }
+.plan-card.featured { transform: none; }
+}

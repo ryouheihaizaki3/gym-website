@@ -1,0 +1,181 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iron Forge Fitness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">IRON FORGE</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p>BUILD YOUR BEST SELF</p>
+      <h1>NO EXCUSES.<br>ONLY RESULTS.</h1>
+      <div class="hero-buttons">
+        <a href="#plans" class="btn primary-btn">Join Today</a>
+        <a href="#plans" class="btn secondary-btn">View Plans</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="statistics">
+    <div><h2>1200+</h2><p>Members</p></div>
+    <div><h2>35+</h2><p>Trainers</p></div>
+    <div><h2>18</h2><p>Years</p></div>
+    <div><h2>24/7</h2><p>Access</p></div>
+  </section>
+
+  <section class="programs" id="programs">
+    <div class="section-heading">
+      <p>WHAT WE OFFER</p>
+      <h2>Our Programs</h2>
+    </div>
+
+```
+<div class="program-grid">
+  <div class="program-card strength"><h3>Strength Training</h3><p>Build power, muscle and confidence.</p></div>
+  <div class="program-card crossfit"><h3>CrossFit</h3><p>High-energy workouts for full-body fitness.</p></div>
+  <div class="program-card weightloss"><h3>Weight Loss</h3><p>Train smarter and reach your goals.</p></div>
+  <div class="program-card yoga"><h3>Yoga</h3><p>Improve flexibility, focus and balance.</p></div>
+</div>
+```
+
+  </section>
+
+  <section class="plans" id="plans">
+    <div class="section-heading">
+      <p>MEMBERSHIP</p>
+      <h2>Choose Your Plan</h2>
+    </div>
+
+```
+<div class="toggle-box">
+  <span id="monthlyLabel" class="active-label">Monthly</span>
+  <label class="switch">
+    <input type="checkbox" id="planToggle">
+    <span class="slider"></span>
+  </label>
+  <span id="yearlyLabel">Yearly <small>Save 20%</small></span>
+</div>
+
+<div class="plan-grid">
+  <div class="plan-card">
+    <h3>Basic</h3>
+    <div class="price"><span class="currency">R</span><span class="price-value" data-monthly="299" data-yearly="2870">299</span><span>/ <span class="period">month</span></span></div>
+    <ul>
+      <li>✓ Gym Access</li>
+      <li>✓ Locker</li>
+      <li>✓ Free Wi-Fi</li>
+    </ul>
+    <button>Choose Plan</button>
+  </div>
+
+  <div class="plan-card featured">
+    <p class="popular">MOST POPULAR</p>
+    <h3>Premium</h3>
+    <div class="price"><span class="currency">R</span><span class="price-value" data-monthly="499" data-yearly="4790">499</span><span>/ <span class="period">month</span></span></div>
+    <ul>
+      <li>✓ Everything in Basic</li>
+      <li>✓ Group Classes</li>
+      <li>✓ Personal Coach</li>
+    </ul>
+    <button>Choose Plan</button>
+  </div>
+
+  <div class="plan-card">
+    <h3>VIP</h3>
+    <div class="price"><span class="currency">R</span><span class="price-value" data-monthly="799" data-yearly="7670">799</span><span>/ <span class="period">month</span></span></div>
+    <ul>
+      <li>✓ Everything in Premium</li>
+      <li>✓ Nutrition Plan</li>
+      <li>✓ Sauna Access</li>
+    </ul>
+    <button>Choose Plan</button>
+  </div>
+</div>
+```
+
+  </section>
+
+  <section class="trainers" id="trainers">
+    <div class="section-heading">
+      <p>OUR TEAM</p>
+      <h2>Meet Our Trainers</h2>
+    </div>
+    <div class="trainer-grid">
+      <div class="trainer-card"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="Trainer"><h3>Alex Mokoena</h3><p>Strength Coach</p></div>
+      <div class="trainer-card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=600&q=80" alt="Trainer"><h3>Kayla Smith</h3><p>Fitness Trainer</p></div>
+      <div class="trainer-card"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=600&q=80" alt="Trainer"><h3>Daniel Jacobs</h3><p>CrossFit Coach</p></div>
+    </div>
+  </section>
+
+  <section class="bmi-section">
+    <div class="bmi-box">
+      <div>
+        <p class="orange-text">HEALTH CHECK</p>
+        <h2>BMI Calculator</h2>
+        <p>Enter your height and weight to calculate your Body Mass Index.</p>
+      </div>
+      <div class="bmi-form">
+        <input type="number" id="height" placeholder="Height in cm">
+        <input type="number" id="weight" placeholder="Weight in kg">
+        <button id="calculateBtn">Calculate</button>
+        <div id="bmiResult">Your result will appear here.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="section-heading">
+      <p>TESTIMONIALS</p>
+      <h2>What Members Say</h2>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card"><div class="stars">★★★★★</div><p>"The trainers push me every day. I have never felt stronger."</p><h4>— Thabo N.</h4></div>
+      <div class="testimonial-card"><div class="stars">★★★★★</div><p>"Great equipment, great energy and a real fitness community."</p><h4>— Lerato M.</h4></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-heading">
+      <p>CONTACT US</p>
+      <h2>Start Your Journey Today</h2>
+    </div>
+    <div class="contact-grid">
+      <iframe src="https://www.google.com/maps?q=Benoni%20South%20Africa&output=embed" loading="lazy"></iframe>
+      <div class="contact-info">
+        <h3>Iron Forge Fitness</h3>
+        <p><strong>Address:</strong> 45 Fitness Road, Benoni</p>
+        <p><strong>Phone:</strong> +27 11 555 0123</p>
+        <p><strong>Email:</strong> hello@ironforge.co.za</p>
+        <p><strong>Hours:</strong><br>Monday–Friday: 5 AM – 10 PM<br>Saturday–Sunday: 6 AM – 8 PM</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="logo">IRON FORGE</div>
+    <div class="socials"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+    <p>© 2026 Iron Forge Fitness. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
